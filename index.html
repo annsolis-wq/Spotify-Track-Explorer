@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify Track Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+	  <p><a href="documentation.html">Documentation</a></p>
+    <h1>Which artists and genres appear most often?</h1>
+    <p>Each bar counts the tracks listed for an artist. Select a bar to see those tracks.</p>
+
+    <label for="rankingMode">Rank by:</label>
+<select id="rankingMode">
+  <option value="artist">Artist</option>
+  <option value="genre">Genre</option>
+</select>
+
+<label for="artistLimit">Show:</label>
+<select id="artistLimit">
+  <option value="10">Top 10</option>
+  <option value="20" selected>Top 20</option>
+  <option value="50">Top 50</option>
+</select>
+
+    <svg id="chart" aria-label="Bar chart ranking artists by number of tracks"></svg>
+
+    <section id="details">
+      <h2>Tracks</h2>
+      <p>Click an artist’s bar to list their tracks here.</p>
+    </section>
+  </main>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

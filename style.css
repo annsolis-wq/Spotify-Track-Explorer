@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 24px;
+  background: white;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+label {
+  font-weight: bold;
+}
+
+select {
+  margin-left: 8px;
+  padding: 6px;
+}
+
+#chart {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  overflow: visible;
+}
+
+.bar {
+  fill: #6b4c9a;
+  cursor: pointer;
+}
+
+.bar:hover {
+  fill: #e07a3f;
+}
+
+.artist-label {
+  font-size: 13px;
+  fill: #333;
+  cursor: pointer;
+}
+
+.count-label {
+  font-size: 12px;
+  fill: #333;
+}
+
+#details {
+  margin-top: 30px;
+  padding-top: 16px;
+  border-top: 1px solid #ddd;
+}
+
+#details li {
+  margin: 6px 0;
+}
+
+main img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px 0 32px;
+}

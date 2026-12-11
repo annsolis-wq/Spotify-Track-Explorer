@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Documentation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p><a href="index.html">Open the interactive visualization</a></p>
+
+    <h1>Spotify Track Explorer: Project Documentation</h1>
+
+    <h2>Question</h2>
+    <p>Which artists and genres appear most often in this dataset, and what tracks make up those counts?</p>
+
+    <h2>Dataset</h2>
+    <p>
+      The visualization uses a Spotify track dataset. The fields used include
+      artist name, track name, artist genres, album name, and track popularity.
+      Each row represents a track in the dataset.
+    </p>
+
+    <h2>Design process</h2>
+    <p>
+      I started with a ranked bar chart because it makes it easy to compare
+      counts. I added a menu to switch between artists and genres, a control
+      for the number of bars shown, and a click interaction that displays
+      matching tracks.
+    </p>
+
+    <h3>Initial sketch</h3>
+ 
+    <img src="sketch.jpg" alt="Initial sketch of the visualization">
+
+    <h2>Design choices</h2>
+    <p>
+      Horizontal bars make category names easy to read. Bar length represents
+      the number of tracks. The Artist/Genre menu changes the categories being
+      ranked, and clicking a bar reveals tracks associated with that artist or
+      genre.
+    </p>
+
+    <h2>Findings</h2>
+    <ul>
+      <li>Taylor Swift is the most represented artist in this dataset, with 330 listed tracks.</li>
+      <li>Soundtrack is the most frequent genre, with 451 tracks. Pop ranks second.</li>
+      <li>Some artists high in the artist ranking also appear among tracks tagged pop.</li>
+    </ul>
+    <p>
+      These are counts in this dataset; they do not measure overall Spotify
+      popularity. The track list shows up to 30 results, so it does not establish
+      that other artists are absent from a genre.
+    </p>
+
+    <h2>Visualization evidence</h2>
+    <h3>Artist ranking</h3>
+    <img src="artist-ranking.png" alt="Artist ranking chart">
+
+    <h3>Genre ranking</h3>
+    <img src="genre-ranking.png" alt="Genre ranking chart">
+
+    <h3>Tracks revealed after selecting a bar</h3>
+    <img src="track-details.png" alt="Track list for a selected artist or genre">
+
+    <h2>Project video</h2>
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/Dt9jTzocNU4?si=ZwgDJ4afp8XU1_8h" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </main>
+</body>
+</html>
